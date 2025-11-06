@@ -10,13 +10,15 @@ export default function HomePage() {
       <header className="border-b border-border">
         <div className="mx-auto max-w-6xl flex items-center justify-between h-20">
           <div className="flex items-center h-full">
-            <Image
-              src="/Genpact-Logo.png"
-              alt="Genpact Logo"
-              width={250}
-              height={150}
-              className="px-6 mx-auto"
-            />
+            <Link href="/" className="flex items-center cursor-pointer">
+              <Image
+                src="/Genpact-Logo.png"
+                alt="Genpact Logo"
+                width={250}
+                height={150}
+                className="pl-6 mx-auto cursor-pointer"
+              />
+            </Link>
           </div>
           <nav className="hidden md:flex items-center gap-6 text-sm text-muted-foreground">
             <a href="#how-it-works" className="hover:text-foreground cursor-pointer">
